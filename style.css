@@ -6,8 +6,8 @@
   --ink: #222;
   --muted: #555;
   --line: #e3e3e3;
-  --wide: 1200px;
-  --text: 960px;
+  --wide: 1800px;
+  --text: 1440px;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -154,6 +154,9 @@ a:hover { text-decoration: underline; }
 .section:first-of-type { padding-top: 50px; }
 
 /* === Home videos: pre-cropped files, shown at natural proportions === */
-.videos { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+.videos { max-width: var(--wide); margin: 0 auto; padding: 40px 20px; }
 .videos video { display: block; width: 100%; height: auto; margin-bottom: 60px; }
 .hero { padding-top: 70px; }
+
+/* Space between entries in Education / Experience */
+.profile > div + div { margin-top: 32px; }
