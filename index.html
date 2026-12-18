@@ -8,47 +8,58 @@
 </head>
 <body>
 
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="container">
-      <nav>
-        <ul class="nav">
-          <li><a href="#home">HOME</a></li>
-          <li><a href="#education">EDUCATION</a></li>
-          <li><a href="#experience">EXPERIENCE</a></li>
-          <li><a href="#award">AWARD</a></li>
-          <li><a href="#publication">PUBLICATION</a></li>
-          <li><a href="#project">PROJECT</a></li>
-          <li><a href="#contact">CONTACT</a></li>
-        </ul>
-      </nav>
-    </div>
+  <!-- Site header: title, navigation, social icons -->
+  <header class="site-header">
+    <a class="site-title" href="#home">Jihoon Kim</a>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#award">Award</a></li>
+        <li><a href="#publication">Publication</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="social">
+        <a href="mailto:kimjihoon@korea.ac.kr" aria-label="Email"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email"></a>
+        <a href="https://www.linkedin.com/in/jihoon-kim-0029833a0" target="_blank" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://scholar.google.com/citations?user=WzPZDCwAAAAJ&hl=ko" target="_blank" aria-label="Google Scholar"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/googlescholar.svg" alt="Google Scholar"></a>
+      </div>
+    </nav>
   </header>
 
-<section id="home" class="hero">
-  <div class="hero-text-group">
-    <h1 class="hero-title">Welcome to Jihoon's Homepage</h1>
-    <p class="hero-subtitle">
-      <em>Exploring the physics of compressible and wall-bounded turbulent flows for advanced aerodynamic understanding.</em>
-    </p>
-    <a class="cv-button" href="files/Curriculum_Vitae_JihoonKim_web.pdf" target="_blank">
-      📄 Curriculum Vitae
-    </a>
-  </div>
-</section>
-
-<section id="hero-video" class="section">
-  <div class="hero-video-wrap">
-    <video autoplay muted loop playsinline class="hero-video">
+  <!-- Banner video -->
+  <div class="banner">
+    <video autoplay muted loop playsinline>
       <source src="Video/Intro_video.mp4" type="video/mp4" />
     </video>
   </div>
-  <div class="extra-video-wrap">
-    <video class="extra-video" autoplay muted loop playsinline preload="auto">
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <h1 class="hero-title">Welcome to Jihoon's Homepage</h1>
+    <p class="hero-subtitle">
+      Exploring the physics of compressible and wall-bounded turbulent flows for advanced aerodynamic understanding.
+    </p>
+    <p class="hero-links">
+      <a class="cv-button" href="files/Curriculum_Vitae_JihoonKim_web.pdf" target="_blank">Curriculum Vitae</a>
+      <a href="#publication">Check out my research</a>
+    </p>
+    <hr>
+  </section>
+
+  <!-- Featured row -->
+  <section class="featured">
+    <video class="featured-video" autoplay muted loop playsinline preload="auto">
       <source src="Video/Movie%286%29.mp4" type="video/mp4">
     </video>
-  </div>
-</section>
+    <div class="featured-row">
+      <img src="Image/Project1.jpg" alt="Shock wave/turbulent boundary layer interaction">
+      <img src="Image/Project2.jpg" alt="Compressible flow aerodynamics">
+      <img src="Image/Project6.jpg" alt="Multiphase boiling heat transfer">
+    </div>
+  </section>
 
   <!-- Education Section -->
   <section id="education" class="section">
@@ -139,6 +150,7 @@
         <em>Aerospace Science and Technology</em> 131, 107962.
         <a href="https://doi.org/10.1016/j.ast.2022.107962" target="_blank">[DOI]</a>
       </li>
+      <li>
         LE, T. T. G., <strong>KIM, J.</strong>, JANG, K. S., LEE, K. S. & RYU, J. 2022 <strong>Numerical study of unsteady compressible flow induced by multiple pods operating in the hyperloop system.</strong> 
         <em>Journal of Wind Engineering and Industrial Aerodynamics</em> 226, 105024.
         <a href="https://doi.org/10.1016/j.jweia.2022.105024" target="_blank">[DOI]</a>
@@ -250,17 +262,6 @@
   <section id="contact" class="section">
     <div class="container">
       <h2>Contact</h2>
-      <div class="contact-icons">
-        <a href="mailto:kimjihoon@korea.ac.kr" target="_blank">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Gmail">
-        </a>
-        <a href="https://www.linkedin.com/in/jihoon-kim-0029833a0" target="_blank">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
-        </a>
-        <a href="https://scholar.google.com/citations?user=WzPZDCwAAAAJ&hl=ko" target="_blank">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/googlescholar.svg" alt="Google Scholar">
-        </a>
-      </div>
       <p>Email: <a href="mailto:kimjihoon@korea.ac.kr">kimjihoon@korea.ac.kr</a></p>
       <p>LinkedIn: <a href="https://www.linkedin.com/in/jihoon-kim-0029833a0" target="_blank">linkedin.com/in/jihoonkim</a></p>
       <p>Google Scholar: <a href="https://scholar.google.com/citations?user=WzPZDCwAAAAJ&hl=ko" target="_blank">scholar.google.com/citations?user=WzPZDCwAAAAJ</a></p>
@@ -268,6 +269,7 @@
   </section>
     
   <footer class="footer">
+  <a class="footer-title" href="#home">Jihoon Kim</a>
   <p>© Jihoon Kim. All rights reserved.</p>
   </footer>
 
