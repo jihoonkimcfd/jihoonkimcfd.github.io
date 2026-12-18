@@ -15,7 +15,7 @@ html { scroll-behavior: smooth; }
 section[id] { scroll-margin-top: 20px; }
 
 body {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.65;
   font-size: 18px;
   color: var(--ink);
@@ -47,7 +47,7 @@ a:hover { text-decoration: underline; }
   align-items: center;
   flex-wrap: wrap;
   gap: 10px 34px;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 .site-nav ul {
   display: flex;
@@ -91,7 +91,7 @@ a:hover { text-decoration: underline; }
   color: #fff !important;
   padding: 9px 22px;
   border-radius: 3px;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: .95rem;
 }
 .cv-button:hover { background: var(--cardinal-dark); text-decoration: none !important; }
@@ -146,3 +146,7 @@ a:hover { text-decoration: underline; }
   .hero-title { font-size: 1.6rem; }
   .featured-row { grid-template-columns: 1fr; }
 }
+
+/* Active page in menu */
+.site-nav ul a.active { border-color: #fff; font-weight: bold; }
+.section:first-of-type { padding-top: 50px; }
